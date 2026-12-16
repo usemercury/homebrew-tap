@@ -1,6 +1,6 @@
 cask "mercury" do
-  version "0.5.0"
-  sha256 "089ccd38710040da64db95fdbcb8f8ceb778fedd765cda4ce3988492d85adcc8"
+  version "0.6.0"
+  sha256 "b263bc7ee0cf96b5c260464f7544e80ff6dbdc6a26b3530544e51f8dddeed1c1"
 
   url "https://github.com/usemercury/mercury-releases/releases/download/v#{version}/Mercury_#{version}_universal.dmg"
   name "Mercury"
